@@ -13,7 +13,7 @@
  "standing": null,
  "thanks": "Special thanks to **[Dr. Anirudh Singh Rana](https://www.bits-pilani.ac.in/pilani/anirudh-singh-rana/)** (Department of Mathematics, Birla Institute of Technology and Science, Pilani Campus, Pilani, Rajasthan, India, 333031), who made this possible by arranging computing time on **Sharanga**, the high-performance computing facility of the Birla Institute of Technology and Science, Pilani, Hyderabad Campus ([sharanga.hpc.bits-hyderabad.ac.in](https://sharanga.hpc.bits-hyderabad.ac.in/)). The search ran on CPU compute nodes there (a 192-core Zen 5 node, job 472797), and the eleven proofs on the same node.\n\nI gratefully acknowledge the computing time provided on the high performance computing facility, Sharanga, at the Birla Institute of Technology and Science - Pilani, Hyderabad Campus.",
  "section": "record",
- "status": "beats the 350-digit AP-11 on Luhn's list (read 29 Nov 2026); not yet listed there",
+ "status": "largest known AP-11 on Luhn's list (read 29 Nov 2026)",
  "first_term": "116248570506307087720155709983452927673598176974046289631794780404540906915240325942055820359717850110289441008121485579365104319922642079729120263525855041575453777788580722619802692513365372209483257265962018200969640365022973264476893004514441635487875856138333581047085821362469457781446475826015203800302792812605894835251482602353548824854609241",
  "last_term": "126851611650364627846235898922190107885036572338133636356195496532155707619941114174877767633509788382271143638045390266044014245928340417889964358549901854796832097317560582233548904700554193967796888680541854164376632969784114680907922242316863155009134880723302498824237650208243194428638045625423113354428875224523794115240464787915430250148131841"
 }
