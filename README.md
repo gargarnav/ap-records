@@ -18,6 +18,7 @@ The largest known AP-k for its k on Norman Luhn's list, or found to beat it.
 | 15 | 76 | (198301127768 + 848309427·n)·163# + 1 | 13 November 2026 | largest known AP-15 on Luhn's list (read 27 Nov 2026) | [`ap15-76/`](ap15-76/) |
 | 16 | 61 | (289822162743 + 153276754·n)·127# + 1 | 27 November 2026 | largest known AP-16 on Luhn's list (read 28 Nov 2026) | [`ap16-61/`](ap16-61/) |
 | 18 | 41 | (301916538450 + 1029495088·n)·73# + 1 | 28 November 2026 | largest known AP-18 on Luhn's list (read 28 Nov 2026) | [`ap18-41/`](ap18-41/) |
+| 20 | 31 | (679100631 + 7264604·n)·59# + 21347 | 1 December 2026 | beats the 30-digit AP-20 on Luhn's list (read 1 Dec 2026) | [`ap20-31/`](ap20-31/) |
 
 ## On the Prime Pages
 
@@ -40,8 +41,8 @@ Kept for the record; since passed by later finds. Their folders are under [`olde
 | 8 | 1060 | (1949393125561 + 687013519·n)·2459# + 1 | 4 November 2026 | was #5 on the Prime Pages AP-8 list (5 Nov 2026); passed on 6 Nov 2026 | [`older/ap8-1060-2/`](older/ap8-1060-2/) |
 | 8 | 1060 | (1956408873485 + 459191252·n)·2459# + 1 | 5 November 2026 | was #3 on the Prime Pages AP-8 list (5 Nov 2026); passed on 6 Nov 2026 | [`older/ap8-1060-3/`](older/ap8-1060-3/) |
 
-Each folder has the terms, an ECPP certificate (format of [CM](https://www.multiprecision.org/cm/), checked with `ecpp-check`) and an N−1
-certificate for every term, the certificates as one zip, and a short check anyone can run.
+Each folder has the terms, an ECPP certificate (format of [CM](https://www.multiprecision.org/cm/), checked with `ecpp-check`) for every term (and
+an N−1 certificate for the forms ending in + 1), the certificates as one zip, and a short check anyone can run.
 
 Records for primes in arithmetic progression are kept by Norman Luhn at https://www.pzktupel.de/PAP/aprecords.php. The standing column and the README in
 each folder give the date the list was read; this repository does not track later changes to those lists.
