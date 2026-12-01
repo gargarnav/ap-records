@@ -1,0 +1,20 @@
+{
+ "k": 20,
+ "digits": 31,
+ "a": 679100631,
+ "d": 7264604,
+ "P": 59,
+ "c": 21347,
+ "found": "2026-12-01",
+ "found_text": "1 December 2026",
+ "dir": "ap20-31",
+ "beats": "a 30-digit AP-20 (Norman Luhn, 14 August 2025)",
+ "list_updated": "29 November 2026",
+ "read": "1 December 2026",
+ "standing": null,
+ "thanks": null,
+ "section": "record",
+ "status": "beats the 30-digit AP-20 on Luhn's list (read 1 Dec 2026)",
+ "first_term": "1305747767051506750500612274517",
+ "last_term": "1571141525136168931838743361837"
+}
