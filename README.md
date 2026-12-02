@@ -18,7 +18,7 @@ The largest known AP-k for its k on Norman Luhn's list, or found to beat it.
 | 15 | 76 | (198301127768 + 848309427·n)·163# + 1 | 13 November 2026 | largest known AP-15 on Luhn's list (read 27 Nov 2026) | [`ap15-76/`](ap15-76/) |
 | 16 | 61 | (289822162743 + 153276754·n)·127# + 1 | 27 November 2026 | largest known AP-16 on Luhn's list (read 28 Nov 2026) | [`ap16-61/`](ap16-61/) |
 | 18 | 41 | (301916538450 + 1029495088·n)·73# + 1 | 28 November 2026 | largest known AP-18 on Luhn's list (read 28 Nov 2026) | [`ap18-41/`](ap18-41/) |
-| 20 | 31 | (679100631 + 7264604·n)·59# + 21347 | 1 December 2026 | beats the 30-digit AP-20 on Luhn's list (read 1 Dec 2026) | [`ap20-31/`](ap20-31/) |
+| 20 | 31 | (679100631 + 7264604·n)·59# + 21347 | 1 December 2026 | largest known AP-20 on Luhn's list (read 1 Dec 2026) | [`ap20-31/`](ap20-31/) |
 
 ## On the Prime Pages
 
