@@ -30,6 +30,9 @@ Entries on the Prime Pages list of arithmetic progressions (https://t5k.org/top2
 | 8 | 1101 | (2855314878514 + 77048673·n)·2579# + 1 | 5 November 2026 | #3 on the Prime Pages AP-8 list (read 7 Dec 2026) | [`ap8-1101-1/`](ap8-1101-1/) |
 | 8 | 1101 | (2854509381551 + 480982929·n)·2579# + 1 | 5 November 2026 | #4 on the Prime Pages AP-8 list (read 7 Dec 2026) | [`ap8-1101-2/`](ap8-1101-2/) |
 | 8 | 1101 | (2852099834352 + 934058758·n)·2579# + 1 | 5 November 2026 | #5 on the Prime Pages AP-8 list (read 7 Dec 2026) | [`ap8-1101-3/`](ap8-1101-3/) |
+| 9 | 1015 | (242685614326 + 2630161636·n)·2371# + 1 | 6 December 2026 | #3 on the Prime Pages AP-9 list (read 7 Dec 2026) | [`ap9-1015-1/`](ap9-1015-1/) |
+| 9 | 1015 | (237379181707 + 3179334011·n)·2371# + 1 | 6 December 2026 | #4 on the Prime Pages AP-9 list (read 7 Dec 2026) | [`ap9-1015-2/`](ap9-1015-2/) |
+| 9 | 1015 | (234583774338 + 6155131005·n)·2371# + 1 | 7 December 2026 | #5 on the Prime Pages AP-9 list (read 7 Dec 2026) | [`ap9-1015-3/`](ap9-1015-3/) |
 
 ## Older
 
