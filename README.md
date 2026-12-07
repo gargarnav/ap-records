@@ -10,6 +10,7 @@ The largest known AP-k for its k on Norman Luhn's list, or found to beat it.
 
 | k | digits | primes for n = 0 to k−1 | found | standing | folder |
 |---|---|---|---|---|---|
+| 8 | 2272 | (531605871321 + 6655214870·n)·5303# + 1 | 6 December 2026 | largest known AP-8 on Luhn's list (read 6 Dec 2026); #1 on the Prime Pages AP-8 list (read 7 Dec 2026) | [`ap8-2272/`](ap8-2272/) |
 | 9 | 1060 | (1966563924243 + 241047628·n)·2459# + 1 | 6 November 2026 | largest known AP-9 on Luhn's list and #1 on the Prime Pages AP-9 list (both read 27 Nov 2026) | [`ap9-1060/`](ap9-1060/) |
 | 10 | 513 | (463736765183 + 4328827402·n)·1193# + 1 | 28 November 2026 | largest known AP-10 on Luhn's list (read 29 Nov 2026) | [`ap10-513/`](ap10-513/) |
 | 11 | 351 | (460736574476 + 4202381874·n)·821# + 1 | 29 November 2026 | largest known AP-11 on Luhn's list (read 29 Nov 2026) | [`ap11-351/`](ap11-351/) |
@@ -26,10 +27,9 @@ Entries on the Prime Pages list of arithmetic progressions (https://t5k.org/top2
 
 | k | digits | primes for n = 0 to k−1 | found | standing | folder |
 |---|---|---|---|---|---|
-| 8 | 1101 | (2855314878514 + 77048673·n)·2579# + 1 | 5 November 2026 | #2 on the Prime Pages AP-8 list (read 27 Nov 2026) | [`ap8-1101-1/`](ap8-1101-1/) |
-| 8 | 1101 | (2854509381551 + 480982929·n)·2579# + 1 | 5 November 2026 | #3 on the Prime Pages AP-8 list (read 27 Nov 2026) | [`ap8-1101-2/`](ap8-1101-2/) |
-| 8 | 1101 | (2852099834352 + 934058758·n)·2579# + 1 | 5 November 2026 | #4 on the Prime Pages AP-8 list (read 27 Nov 2026) | [`ap8-1101-3/`](ap8-1101-3/) |
-| 8 | 1101 | (2851680244323 + 1022542838·n)·2579# + 1 | 5 November 2026 | #5 on the Prime Pages AP-8 list (read 27 Nov 2026) | [`ap8-1101-4/`](ap8-1101-4/) |
+| 8 | 1101 | (2855314878514 + 77048673·n)·2579# + 1 | 5 November 2026 | #3 on the Prime Pages AP-8 list (read 7 Dec 2026) | [`ap8-1101-1/`](ap8-1101-1/) |
+| 8 | 1101 | (2854509381551 + 480982929·n)·2579# + 1 | 5 November 2026 | #4 on the Prime Pages AP-8 list (read 7 Dec 2026) | [`ap8-1101-2/`](ap8-1101-2/) |
+| 8 | 1101 | (2852099834352 + 934058758·n)·2579# + 1 | 5 November 2026 | #5 on the Prime Pages AP-8 list (read 7 Dec 2026) | [`ap8-1101-3/`](ap8-1101-3/) |
 
 ## Older
 
@@ -37,6 +37,7 @@ Kept for the record; since passed by later finds. Their folders are under [`olde
 
 | k | digits | primes for n = 0 to k−1 | found | standing | folder |
 |---|---|---|---|---|---|
+| 8 | 1101 | (2851680244323 + 1022542838·n)·2579# + 1 | 5 November 2026 | was #5 on the Prime Pages AP-8 list (6 Nov 2026); passed on 7 Dec 2026 | [`older/ap8-1101-4/`](older/ap8-1101-4/) |
 | 8 | 1060 | (1950740727977 + 445136050·n)·2459# + 1 | 4 November 2026 | was #4 on the Prime Pages AP-8 list (5 Nov 2026); passed on 6 Nov 2026 | [`older/ap8-1060-1/`](older/ap8-1060-1/) |
 | 8 | 1060 | (1949393125561 + 687013519·n)·2459# + 1 | 4 November 2026 | was #5 on the Prime Pages AP-8 list (5 Nov 2026); passed on 6 Nov 2026 | [`older/ap8-1060-2/`](older/ap8-1060-2/) |
 | 8 | 1060 | (1956408873485 + 459191252·n)·2459# + 1 | 5 November 2026 | was #3 on the Prime Pages AP-8 list (5 Nov 2026); passed on 6 Nov 2026 | [`older/ap8-1060-3/`](older/ap8-1060-3/) |
