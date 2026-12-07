@@ -1,5 +1,7 @@
 # AP-8: eight primes in arithmetic progression, 1101 digits
 
+> **Older record (7 Dec 2026):** this AP-8 was on the Prime Pages AP-8 list until 7 December 2026, when the 2,272-digit AP-8 by the same discoverer passed it ([`ap8-2272/`](../../ap8-2272/)).
+
 ```
 (2851680244323 + 1022542838·n)·2579# + 1,   n = 0, 1, ..., 7
 ```
@@ -13,7 +15,7 @@ Eight primes in arithmetic progression, each with 1101 digits. Here 2579# is the
   Andreas Enge, checked with its `ecpp-check` verifier, and an N−1 certificate.
 - The terms for n = −1 and n = 8 are composite, so the progression has exactly eight terms.
 
-Not a record. On 6 November 2026 this progression was #5 on the Prime Pages [AP-8 Top 20 list](https://t5k.org/top20/page.php?id=14), behind a 2,270-digit AP-8 from 2019. The other three 1,101-digit AP-8s on that list are also in this repository.
+Not a record. On 6 November 2026 this progression was #5 on the Prime Pages [AP-8 Top 20 list](https://t5k.org/top20/page.php?id=14), behind a 2,270-digit AP-8 from 2019. It dropped off that list on 7 December 2026, when the 2,272-digit AP-8 in this repository was listed.
 
 ## The terms
 

@@ -13,7 +13,7 @@ Eight primes in arithmetic progression, each with 1101 digits. Here 2579# is the
   Andreas Enge, checked with its `ecpp-check` verifier, and an N−1 certificate.
 - The terms for n = −1 and n = 8 are composite, so the progression has exactly eight terms.
 
-Not a record. On 6 November 2026 this progression was #3 on the Prime Pages [AP-8 Top 20 list](https://t5k.org/top20/page.php?id=14), behind a 2,270-digit AP-8 from 2019. The other three 1,101-digit AP-8s on that list are also in this repository.
+Not a record. On 7 December 2026 this progression was #4 on the Prime Pages [AP-8 Top 20 list](https://t5k.org/top20/page.php?id=14), behind the 2,272-digit AP-8 by the same discoverer ([`ap8-2272/`](../ap8-2272/)) and a 2,270-digit AP-8 from 2019 (it was #3 from 6 November 2026). The other two 1,101-digit AP-8s on that list are also in this repository; a fourth dropped off on 7 December 2026 ([`older/ap8-1101-4/`](../older/ap8-1101-4/)).
 
 ## The terms
 
