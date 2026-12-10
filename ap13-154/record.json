@@ -1,0 +1,19 @@
+{
+ "k": 13,
+ "digits": 154,
+ "a": 3855412958817,
+ "d": 3697503326,
+ "P": 349,
+ "found": "2026-12-09",
+ "found_text": "9 December 2026",
+ "dir": "ap13-154",
+ "beats": "a 152-digit AP-13 (Norman Luhn, 5 January 2026)",
+ "list_updated": "6 December 2026",
+ "read": "6 December 2026",
+ "standing": null,
+ "thanks": "Special thanks to **[Dr. Anirudh Singh Rana](https://www.bits-pilani.ac.in/pilani/anirudh-singh-rana/)** (Department of Mathematics, Birla Institute of Technology and Science, Pilani Campus, Pilani, Rajasthan, India, 333031), who made this possible by arranging computing time on **Sharanga**, the high-performance computing facility of the Birla Institute of Technology and Science, Pilani, Hyderabad Campus ([sharanga.hpc.bits-hyderabad.ac.in](https://sharanga.hpc.bits-hyderabad.ac.in/)). The search ran on CPU compute nodes there (a 192-core Zen 4 node, job 489014 and earlier pieces of the same row), and the thirteen proofs on the same node.\n\nI gratefully acknowledge the computing time provided on the high performance computing facility, Sharanga, at the Birla Institute of Technology and Science - Pilani, Hyderabad Campus.",
+ "section": "record",
+ "status": "would beat Luhn's 152-digit AP-13 (his list read 6 Dec 2026)",
+ "first_term": "1008370558268789597330503830871373526154703875325466798881907694993145400412047746700801532333156920105812552291134831332454132869023345756923549525372291",
+ "last_term": "1019975396036985624543438437965637529792399460375874968638917067660733225257783124567889778653929345590300127794978404377620564256632678597687853667099731"
+}
