@@ -15,6 +15,7 @@ The largest known AP-k for its k on Norman Luhn's list, or found to beat it.
 | 10 | 513 | (463736765183 + 4328827402·n)·1193# + 1 | 28 November 2026 | largest known AP-10 on Luhn's list (read 29 Nov 2026) | [`ap10-513/`](ap10-513/) |
 | 11 | 351 | (460736574476 + 4202381874·n)·821# + 1 | 29 November 2026 | largest known AP-11 on Luhn's list (read 29 Nov 2026) | [`ap11-351/`](ap11-351/) |
 | 12 | 202 | (145330438399 + 819928252·n)·461# + 1 | 7 November 2026 | largest known AP-12 on Luhn's list (read 27 Nov 2026) | [`ap12-202/`](ap12-202/) |
+| 13 | 154 | (3855412958817 + 3697503326·n)·349# + 1 | 9 December 2026 | would beat Luhn's 152-digit AP-13 (his list read 6 Dec 2026) | [`ap13-154/`](ap13-154/) |
 | 14 | 104 | (541343583659 + 2878343921·n)·229# + 1 | 14 November 2026 | largest known AP-14 on Luhn's list (read 27 Nov 2026) | [`ap14-104/`](ap14-104/) |
 | 15 | 76 | (198301127768 + 848309427·n)·163# + 1 | 13 November 2026 | largest known AP-15 on Luhn's list (read 27 Nov 2026) | [`ap15-76/`](ap15-76/) |
 | 16 | 61 | (289822162743 + 153276754·n)·127# + 1 | 27 November 2026 | largest known AP-16 on Luhn's list (read 28 Nov 2026) | [`ap16-61/`](ap16-61/) |
