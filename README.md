@@ -12,10 +12,10 @@ The largest known AP-k for its k on Norman Luhn's list, or found to beat it.
 |---|---|---|---|---|---|
 | 8 | 2272 | (531605871321 + 6655214870·n)·5303# + 1 | 6 December 2026 | largest known AP-8 on Luhn's list (read 6 Dec 2026); #1 on the Prime Pages AP-8 list (read 7 Dec 2026) | [`ap8-2272/`](ap8-2272/) |
 | 9 | 1060 | (1966563924243 + 241047628·n)·2459# + 1 | 6 November 2026 | largest known AP-9 on Luhn's list and #1 on the Prime Pages AP-9 list (both read 27 Nov 2026) | [`ap9-1060/`](ap9-1060/) |
-| 10 | 513 | (463736765183 + 4328827402·n)·1193# + 1 | 28 November 2026 | largest known AP-10 on Luhn's list (read 29 Nov 2026) | [`ap10-513/`](ap10-513/) |
+| 10 | 1000 | (13251204925985 + 35682687052·n)·2339# + 1 | 18 December 2026 | would beat Luhn's 605-digit AP-10 (his list read 19 Dec 2026); Prime Pages ids 142814 to 142823 | [`ap10-1000/`](ap10-1000/) |
 | 11 | 351 | (460736574476 + 4202381874·n)·821# + 1 | 29 November 2026 | largest known AP-11 on Luhn's list (read 29 Nov 2026) | [`ap11-351/`](ap11-351/) |
 | 12 | 202 | (145330438399 + 819928252·n)·461# + 1 | 7 November 2026 | largest known AP-12 on Luhn's list (read 27 Nov 2026) | [`ap12-202/`](ap12-202/) |
-| 13 | 154 | (3855412958817 + 3697503326·n)·349# + 1 | 9 December 2026 | would beat Luhn's 152-digit AP-13 (his list read 6 Dec 2026) | [`ap13-154/`](ap13-154/) |
+| 13 | 154 | (3855412958817 + 3697503326·n)·349# + 1 | 9 December 2026 | largest known AP-13 on Luhn's list (read 19 Dec 2026) | [`ap13-154/`](ap13-154/) |
 | 14 | 104 | (541343583659 + 2878343921·n)·229# + 1 | 14 November 2026 | largest known AP-14 on Luhn's list (read 27 Nov 2026) | [`ap14-104/`](ap14-104/) |
 | 15 | 76 | (198301127768 + 848309427·n)·163# + 1 | 13 November 2026 | largest known AP-15 on Luhn's list (read 27 Nov 2026) | [`ap15-76/`](ap15-76/) |
 | 16 | 61 | (289822162743 + 153276754·n)·127# + 1 | 27 November 2026 | largest known AP-16 on Luhn's list (read 28 Nov 2026) | [`ap16-61/`](ap16-61/) |
@@ -45,6 +45,7 @@ Kept for the record; since passed by later finds. Their folders are under [`olde
 | 8 | 1060 | (1950740727977 + 445136050·n)·2459# + 1 | 4 November 2026 | was #4 on the Prime Pages AP-8 list (5 Nov 2026); passed on 6 Nov 2026 | [`older/ap8-1060-1/`](older/ap8-1060-1/) |
 | 8 | 1060 | (1949393125561 + 687013519·n)·2459# + 1 | 4 November 2026 | was #5 on the Prime Pages AP-8 list (5 Nov 2026); passed on 6 Nov 2026 | [`older/ap8-1060-2/`](older/ap8-1060-2/) |
 | 8 | 1060 | (1956408873485 + 459191252·n)·2459# + 1 | 5 November 2026 | was #3 on the Prime Pages AP-8 list (5 Nov 2026); passed on 6 Nov 2026 | [`older/ap8-1060-3/`](older/ap8-1060-3/) |
+| 10 | 513 | (463736765183 + 4328827402·n)·1193# + 1 | 28 November 2026 | was the largest known AP-10 on Luhn's list (28 Nov 2026); passed on 12 Dec 2026 (Tom Womack, 605 digits) | [`older/ap10-513/`](older/ap10-513/) |
 
 Each folder has the terms, an ECPP certificate (format of [CM](https://www.multiprecision.org/cm/), checked with `ecpp-check`) for every term (and
 an N−1 certificate for the forms ending in + 1), the certificates as one zip, and a short check anyone can run.
