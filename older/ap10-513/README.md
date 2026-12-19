@@ -1,5 +1,7 @@
 # AP-10: ten primes in arithmetic progression, 513 digits
 
+> **Older record (12 Dec 2026):** this AP-10 was the largest known on Norman Luhn's list from 28 November 2026 until 12 December 2026, when Tom Womack's 605-digit AP-10 passed it. The 1,000-digit AP-10 in this repository is in [`ap10-1000/`](../../ap10-1000/).
+
 ```
 (463736765183 + 4328827402·n)·1193# + 1,   n = 0, 1, ..., 9
 ```
