@@ -17,6 +17,8 @@ On 6 November 2026, the largest AP-9 on Norman Luhn's
 [list of records for primes in arithmetic progression](https://www.pzktupel.de/PAP/aprecords.php) (page updated 12 October 2026) was
 a 1,034-digit AP-9 (Norman Luhn, 2025).
 
+It was the largest known AP-9 on that list from 6 November 2026 until Cheng Peng's 1,063-digit AP-9 (26 December 2026) passed it. On 30 December 2026 it was #2 on the Prime Pages [AP-9 Top 20 list](https://t5k.org/top20/page.php?id=14), where it had been #1.
+
 ## The terms
 
 | n | term |

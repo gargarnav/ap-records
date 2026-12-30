@@ -13,7 +13,7 @@ Nine primes in arithmetic progression, each with 1015 digits. Here 2371# is the 
   Andreas Enge, checked with its `ecpp-check` verifier, and an N−1 certificate.
 - The terms for n = −1 and n = 9 are composite, so the progression has exactly nine terms.
 
-Not a record. On 7 December 2026 this progression was #4 on the Prime Pages [AP-9 Top 20 list](https://t5k.org/top20/page.php?id=14), behind the 1,060-digit AP-9 by the same discoverer ([`ap9-1060/`](../ap9-1060/)) and a 1,034-digit AP-9 from 2025, and its ninth term was #13 on that page's Weighted list. The other two 1,015-digit AP-9s found in the same search are also in this repository: [`ap9-1015-1/`](../ap9-1015-1/) and [`ap9-1015-3/`](../ap9-1015-3/).
+Not a record. On 7 December 2026 this progression was #4 on the Prime Pages [AP-9 Top 20 list](https://t5k.org/top20/page.php?id=14), behind the 1,060-digit AP-9 by the same discoverer ([`ap9-1060/`](../ap9-1060/)) and a 1,034-digit AP-9 from 2025, and its ninth term was #13 on that page's Weighted list. The other two 1,015-digit AP-9s found in the same search are also in this repository: [`ap9-1015-1/`](../ap9-1015-1/) and [`ap9-1015-3/`](../ap9-1015-3/). On 30 December 2026, after Cheng Peng's 1,063-digit AP-9 (26 December 2026) was listed, it was #5, and it was no longer on the Weighted list.
 
 ## Acknowledgements
 
